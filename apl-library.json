@@ -1,0 +1,20 @@
+{
+  "name": "far_search",
+  "package": "far-search",
+  "version": "1.0.0",
+  "title": "مكتبة far_search — مكتبة far_search_core للغة APL للغة APL",
+  "description": "مكتبة far_search_core للغة APL. كلمات عربية للغة APL تلف حزمة far_search_core.",
+  "entry": "far_search_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "far-search"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "far_search"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-far_search"
+}
